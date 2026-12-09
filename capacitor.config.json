@@ -1,0 +1,7 @@
+{
+  "appId": "com.n3xq.skytrack",
+  "appName": "SkyTrack",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "plugins": { "CapacitorHttp": { "enabled": true } }
+}
